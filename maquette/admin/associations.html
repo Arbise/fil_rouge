@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Associations | Back-office ISEN</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin">
+  <!-- Le menu latéral du back-office. -->
+  <aside class="admin-menu">
+    <a href="index.html"><img src="../images/logo-isen.png" alt="Back-office, accueil"></a>
+    <nav aria-label="Menu du back-office">
+      <a href="index.html">Tableau de bord</a>
+      <a href="associations.html">Associations</a>
+      <a href="evenements.html">Événements</a>
+      <!-- Plus tard : ce lien ne sera visible que pour les administrateurs. -->
+      <a href="utilisateurs.html">Utilisateurs</a>
+      <a href="../index.html">Voir le site public</a>
+    </nav>
+  </aside>
+  <div class="admin-contenu">
+    <main>
+<h1>Associations</h1>
+<p><a class="bouton" href="association-form.html">Nouvelle association</a></p>
+<!-- Le conteneur permet de faire défiler le tableau sur un téléphone. -->
+<div class="tableau-conteneur">
+  <table>
+    <thead>
+      <tr><th>Nom</th><th>Contact</th><th>Statut</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>BDE</td>
+          <td>bde@exemple.test</td>
+          <td>active</td>
+          <td class="actions">
+            <a href="association-form.html">Modifier</a>
+            <button class="lien">Désactiver</button>
+          </td>
+        </tr>
+        <tr>
+          <td>BDS</td>
+          <td>bds@exemple.test</td>
+          <td>active</td>
+          <td class="actions">
+            <a href="association-form.html">Modifier</a>
+            <button class="lien">Désactiver</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Club Robotique</td>
+          <td>robotique@exemple.test</td>
+          <td>active</td>
+          <td class="actions">
+            <a href="association-form.html">Modifier</a>
+            <button class="lien">Désactiver</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Club Cybersécurité</td>
+          <td>cyber@exemple.test</td>
+          <td>active</td>
+          <td class="actions">
+            <a href="association-form.html">Modifier</a>
+            <button class="lien">Désactiver</button>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</body>
+</html>

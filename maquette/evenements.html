@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- charset gère les accents, viewport adapte la page aux téléphones. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événements | Vie associative ISEN</title>
+  <!-- La police Plus Jakarta Sans, la même que sur le site de l'ISEN. -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <!-- Notre feuille de style. -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- L'en-tête bleu marine avec le logo blanc. -->
+  <header class="entete">
+    <a class="entete-logo" href="index.html">
+      <img src="images/logo-isen.png" alt="ISEN Méditerranée, accueil">
+    </a>
+    <!-- Le menu principal. Plus tard, certains liens dépendront de la personne connectée. -->
+    <nav class="menu" aria-label="Menu principal">
+      <a href="evenements.html">Événements</a>
+      <a href="associations.html">Associations</a>
+      <a href="mes-inscriptions.html">Mes inscriptions</a>
+      <a href="admin/index.html">Back-office</a>
+      <a href="connexion.html">Connexion</a>
+      <a class="bouton" href="inscription.html">Créer un compte</a>
+    </nav>
+  </header>
+  <main>
+
+<section class="section">
+  <h1>Événements</h1>
+
+  <!-- Formulaire de recherche et de filtre (pas encore branché). -->
+  <form class="filtres" action="#">
+    <label>Rechercher
+      <input type="search" name="q" placeholder="Titre ou description">
+    </label>
+    <label>Catégorie
+      <select name="categorie">
+        <option value="">Toutes</option>
+        <option value="Soirée">Soirée</option>
+        <option value="Sport">Sport</option>
+        <option value="Technologie">Technologie</option>
+        <option value="Culture">Culture</option>
+        <option value="Solidarité">Solidarité</option>
+      </select>
+    </label>
+    <button class="bouton">Filtrer</button>
+  </form>
+
+  <!-- Une carte par événement. -->
+  <div class="grille">
+      <article class="carte">
+        <span class="etiquette">Soirée</span>
+        <h3><a href="evenement.html">Soirée de rentrée</a></h3>
+        <p class="date">vendredi 11 décembre 2026 à 18h00</p>
+        <p>Campus de Toulon</p>
+        <p class="discret">Organisé par BDE</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Sport</span>
+        <h3><a href="evenement.html">Tournoi de football</a></h3>
+        <p class="date">vendredi 18 décembre 2026 à 18h00</p>
+        <p>Stade municipal</p>
+        <p class="discret">Organisé par BDS</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Technologie</span>
+        <h3><a href="evenement.html">Atelier soudure</a></h3>
+        <p class="date">jeudi 14 janvier 2027 à 18h00</p>
+        <p>Fablab</p>
+        <p class="discret">Organisé par Club Robotique</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Technologie</span>
+        <h3><a href="evenement.html">Initiation à la cybersécurité</a></h3>
+        <p class="date">jeudi 21 janvier 2027 à 18h00</p>
+        <p>Campus de Marseille</p>
+        <p class="discret">Organisé par Club Cybersécurité</p>
+      </article>
+  </div>
+</section>
+  </main>
+  <footer class="pied">
+    <p>Projet étudiant de vie associative. Site non officiel de l'ISEN Méditerranée.</p>
+  </footer>
+</body>
+</html>

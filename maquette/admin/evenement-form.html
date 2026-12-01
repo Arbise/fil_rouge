@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événement | Back-office ISEN</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin">
+  <!-- Le menu latéral du back-office. -->
+  <aside class="admin-menu">
+    <a href="index.html"><img src="../images/logo-isen.png" alt="Back-office, accueil"></a>
+    <nav aria-label="Menu du back-office">
+      <a href="index.html">Tableau de bord</a>
+      <a href="associations.html">Associations</a>
+      <a href="evenements.html">Événements</a>
+      <!-- Plus tard : ce lien ne sera visible que pour les administrateurs. -->
+      <a href="utilisateurs.html">Utilisateurs</a>
+      <a href="../index.html">Voir le site public</a>
+    </nav>
+  </aside>
+  <div class="admin-contenu">
+    <main>
+<h1>Nouvel événement</h1>
+<!-- Le même formulaire servira à créer et à modifier un événement. -->
+<form class="formulaire-admin" action="#">
+  <label>Titre <input name="titre" required></label>
+  <label>Description <textarea name="description" rows="5" required></textarea></label>
+  <label>Date et heure <input type="datetime-local" name="date" required></label>
+  <label>Lieu <input name="lieu" required></label>
+  <label>Capacité <input type="number" name="capacite" min="1" required></label>
+  <label>Catégorie
+    <select name="categorie" required>
+      <option>Soirée</option>
+      <option>Sport</option>
+      <option>Technologie</option>
+      <option>Culture</option>
+      <option>Solidarité</option>
+    </select>
+  </label>
+  <label>Association
+    <select name="association" required>
+      <option>BDE</option>
+      <option>BDS</option>
+      <option>Club Robotique</option>
+      <option>Club Cybersécurité</option>
+    </select>
+  </label>
+  <button class="bouton">Enregistrer</button>
+</form>
+    </main>
+  </div>
+</body>
+</html>

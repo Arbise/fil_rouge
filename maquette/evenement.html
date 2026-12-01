@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- charset gère les accents, viewport adapte la page aux téléphones. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soirée de rentrée | Vie associative ISEN</title>
+  <!-- La police Plus Jakarta Sans, la même que sur le site de l'ISEN. -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <!-- Notre feuille de style. -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- L'en-tête bleu marine avec le logo blanc. -->
+  <header class="entete">
+    <a class="entete-logo" href="index.html">
+      <img src="images/logo-isen.png" alt="ISEN Méditerranée, accueil">
+    </a>
+    <!-- Le menu principal. Plus tard, certains liens dépendront de la personne connectée. -->
+    <nav class="menu" aria-label="Menu principal">
+      <a href="evenements.html">Événements</a>
+      <a href="associations.html">Associations</a>
+      <a href="mes-inscriptions.html">Mes inscriptions</a>
+      <a href="admin/index.html">Back-office</a>
+      <a href="connexion.html">Connexion</a>
+      <a class="bouton" href="inscription.html">Créer un compte</a>
+    </nav>
+  </header>
+  <main>
+
+<!-- Fiche détaillée d'un événement (exemple). -->
+<section class="section fiche">
+  <p><a href="evenements.html">Retour aux événements</a></p>
+  <span class="etiquette">Soirée</span>
+  <h1>Soirée de rentrée</h1>
+  <p class="date">vendredi 11 décembre 2026 à 18h00</p>
+  <p><strong>Lieu :</strong> Campus de Toulon</p>
+  <p><strong>Organisé par :</strong> <a href="association.html">BDE</a></p>
+  <p>Une soirée pour rencontrer les étudiants de toutes les promotions.</p>
+  <p><strong>Places restantes :</strong> 86 sur 120</p>
+
+  <!-- Plus tard, ce bouton changera selon la situation :
+       pas connecté, déjà inscrit, événement complet... -->
+  <form action="#">
+    <button class="bouton">M'inscrire</button>
+  </form>
+</section>
+  </main>
+  <footer class="pied">
+    <p>Projet étudiant de vie associative. Site non officiel de l'ISEN Méditerranée.</p>
+  </footer>
+</body>
+</html>

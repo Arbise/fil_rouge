@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utilisateurs | Back-office ISEN</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin">
+  <!-- Le menu latéral du back-office. -->
+  <aside class="admin-menu">
+    <a href="index.html"><img src="../images/logo-isen.png" alt="Back-office, accueil"></a>
+    <nav aria-label="Menu du back-office">
+      <a href="index.html">Tableau de bord</a>
+      <a href="associations.html">Associations</a>
+      <a href="evenements.html">Événements</a>
+      <!-- Plus tard : ce lien ne sera visible que pour les administrateurs. -->
+      <a href="utilisateurs.html">Utilisateurs</a>
+      <a href="../index.html">Voir le site public</a>
+    </nav>
+  </aside>
+  <div class="admin-contenu">
+    <main>
+<h1>Utilisateurs</h1>
+<div class="tableau-conteneur">
+  <table>
+    <thead>
+      <tr><th>Nom</th><th>Email</th><th>Rôle</th><th>Association</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Alex Admin</td><td>admin@exemple.test</td><td>admin</td><td></td><td class="actions"><a href="utilisateur-form.html">Modifier les droits</a></td></tr>
+      <tr><td>Sam Responsable</td><td>bde@exemple.test</td><td>responsable</td><td>BDE</td><td class="actions"><a href="utilisateur-form.html">Modifier les droits</a></td></tr>
+      <tr><td>Camille Etudiant</td><td>etudiant@exemple.test</td><td>etudiant</td><td></td><td class="actions"><a href="utilisateur-form.html">Modifier les droits</a></td></tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</body>
+</html>

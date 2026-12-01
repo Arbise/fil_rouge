@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Droits | Back-office ISEN</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin">
+  <!-- Le menu latéral du back-office. -->
+  <aside class="admin-menu">
+    <a href="index.html"><img src="../images/logo-isen.png" alt="Back-office, accueil"></a>
+    <nav aria-label="Menu du back-office">
+      <a href="index.html">Tableau de bord</a>
+      <a href="associations.html">Associations</a>
+      <a href="evenements.html">Événements</a>
+      <!-- Plus tard : ce lien ne sera visible que pour les administrateurs. -->
+      <a href="utilisateurs.html">Utilisateurs</a>
+      <a href="../index.html">Voir le site public</a>
+    </nav>
+  </aside>
+  <div class="admin-contenu">
+    <main>
+<h1>Sam Responsable</h1>
+<!-- Formulaire pour choisir le rôle et l'association d'un compte. -->
+<form class="formulaire-admin" action="#">
+  <label>Rôle
+    <select name="role">
+      <option>etudiant</option>
+      <option selected>responsable</option>
+      <option>admin</option>
+    </select>
+  </label>
+  <label>Association (pour un responsable)
+    <select name="association">
+      <option value="">Aucune</option>
+      <option>BDE</option>
+      <option>BDS</option>
+      <option>Club Robotique</option>
+      <option>Club Cybersécurité</option>
+    </select>
+  </label>
+  <button class="bouton">Enregistrer</button>
+</form>
+    </main>
+  </div>
+</body>
+</html>

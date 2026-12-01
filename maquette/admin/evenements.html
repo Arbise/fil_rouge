@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Événements | Back-office ISEN</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin">
+  <!-- Le menu latéral du back-office. -->
+  <aside class="admin-menu">
+    <a href="index.html"><img src="../images/logo-isen.png" alt="Back-office, accueil"></a>
+    <nav aria-label="Menu du back-office">
+      <a href="index.html">Tableau de bord</a>
+      <a href="associations.html">Associations</a>
+      <a href="evenements.html">Événements</a>
+      <!-- Plus tard : ce lien ne sera visible que pour les administrateurs. -->
+      <a href="utilisateurs.html">Utilisateurs</a>
+      <a href="../index.html">Voir le site public</a>
+    </nav>
+  </aside>
+  <div class="admin-contenu">
+    <main>
+<h1>Événements</h1>
+<p><a class="bouton" href="evenement-form.html">Nouvel événement</a></p>
+<div class="tableau-conteneur">
+  <table>
+    <thead>
+      <tr><th>Titre</th><th>Date</th><th>Association</th><th>Inscrits</th><th>État</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>Soirée de rentrée</td>
+          <td>vendredi 11 décembre 2026 à 18h00</td>
+          <td>BDE</td>
+          <td>34 / 120</td>
+          <td>Publié</td>
+          <td class="actions">
+            <a href="evenement-form.html">Modifier</a>
+            <a href="inscrits.html">Inscrits</a>
+            <button class="lien">Dépublier</button>
+            <button class="lien lien-danger">Supprimer</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Tournoi de football</td>
+          <td>vendredi 18 décembre 2026 à 18h00</td>
+          <td>BDS</td>
+          <td>12 / 40</td>
+          <td>Publié</td>
+          <td class="actions">
+            <a href="evenement-form.html">Modifier</a>
+            <a href="inscrits.html">Inscrits</a>
+            <button class="lien">Dépublier</button>
+            <button class="lien lien-danger">Supprimer</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Atelier soudure</td>
+          <td>jeudi 14 janvier 2027 à 18h00</td>
+          <td>Club Robotique</td>
+          <td>2 / 2</td>
+          <td>Publié</td>
+          <td class="actions">
+            <a href="evenement-form.html">Modifier</a>
+            <a href="inscrits.html">Inscrits</a>
+            <button class="lien">Dépublier</button>
+            <button class="lien lien-danger">Supprimer</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Initiation à la cybersécurité</td>
+          <td>jeudi 21 janvier 2027 à 18h00</td>
+          <td>Club Cybersécurité</td>
+          <td>8 / 30</td>
+          <td>Publié</td>
+          <td class="actions">
+            <a href="evenement-form.html">Modifier</a>
+            <a href="inscrits.html">Inscrits</a>
+            <button class="lien">Dépublier</button>
+            <button class="lien lien-danger">Supprimer</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Gala de fin d'année</td>
+          <td>vendredi 29 janvier 2027 à 18h00</td>
+          <td>BDE</td>
+          <td>0 / 200</td>
+          <td>Brouillon</td>
+          <td class="actions">
+            <a href="evenement-form.html">Modifier</a>
+            <a href="inscrits.html">Inscrits</a>
+            <button class="lien">Publier</button>
+            <button class="lien lien-danger">Supprimer</button>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- charset gère les accents, viewport adapte la page aux téléphones. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Vie associative ISEN</title>
+  <!-- La police Plus Jakarta Sans, la même que sur le site de l'ISEN. -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <!-- Notre feuille de style. -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- L'en-tête bleu marine avec le logo blanc. -->
+  <header class="entete">
+    <a class="entete-logo" href="index.html">
+      <img src="images/logo-isen.png" alt="ISEN Méditerranée, accueil">
+    </a>
+    <!-- Le menu principal. Plus tard, certains liens dépendront de la personne connectée. -->
+    <nav class="menu" aria-label="Menu principal">
+      <a href="evenements.html">Événements</a>
+      <a href="associations.html">Associations</a>
+      <a href="mes-inscriptions.html">Mes inscriptions</a>
+      <a href="admin/index.html">Back-office</a>
+      <a href="connexion.html">Connexion</a>
+      <a class="bouton" href="inscription.html">Créer un compte</a>
+    </nav>
+  </header>
+  <main>
+
+<!-- Grand bandeau : la photo du campus est placée en fond par le CSS. -->
+<section class="banniere">
+  <div class="banniere-texte">
+    <p class="surtitre">Toulon et Marseille</p>
+    <h1>La vie associative de l'école, au même endroit</h1>
+    <p>Découvre les associations, trouve ton prochain événement et inscris-toi en quelques clics.</p>
+    <a class="bouton" href="evenements.html">Voir les événements</a>
+  </div>
+</section>
+
+<!-- Les trois prochains événements. -->
+<section class="section">
+  <h2>Prochains événements</h2>
+  <div class="grille">
+      <article class="carte">
+        <span class="etiquette">Soirée</span>
+        <h3><a href="evenement.html">Soirée de rentrée</a></h3>
+        <p class="date">vendredi 11 décembre 2026 à 18h00</p>
+        <p>Campus de Toulon</p>
+        <p class="discret">Organisé par BDE</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Sport</span>
+        <h3><a href="evenement.html">Tournoi de football</a></h3>
+        <p class="date">vendredi 18 décembre 2026 à 18h00</p>
+        <p>Stade municipal</p>
+        <p class="discret">Organisé par BDS</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Technologie</span>
+        <h3><a href="evenement.html">Atelier soudure</a></h3>
+        <p class="date">jeudi 14 janvier 2027 à 18h00</p>
+        <p>Fablab</p>
+        <p class="discret">Organisé par Club Robotique</p>
+      </article>
+  </div>
+</section>
+
+<!-- Un bloc bleu avec une photo, comme les blocs du site de l'ISEN. -->
+<section class="bloc-bleu">
+  <img src="images/vie-etudiante.jpg" alt="Étudiants réunis devant le campus">
+  <div>
+    <h2>Une école, plein d'associations</h2>
+    <p>Sport, culture, technologie, solidarité : chaque association fait vivre le campus toute l'année.</p>
+    <a class="bouton" href="associations.html">Découvrir les associations</a>
+  </div>
+</section>
+
+<!-- Quelques associations. -->
+<section class="section">
+  <h2>Associations</h2>
+  <div class="grille">
+      <article class="carte">
+        <!-- Pas de logo : on affiche la première lettre du nom. -->
+        <span class="logo-asso logo-lettre" aria-hidden="true">B</span>
+        <h3><a href="association.html">BDE</a></h3>
+        <p>Le bureau des étudiants organise les soirées, le week-end d'intégration et les grands moments de l'année.</p>
+      </article>
+      <article class="carte">
+        <!-- Pas de logo : on affiche la première lettre du nom. -->
+        <span class="logo-asso logo-lettre" aria-hidden="true">B</span>
+        <h3><a href="association.html">BDS</a></h3>
+        <p>Le bureau des sports propose des entraînements et des tournois toute l'année.</p>
+      </article>
+      <article class="carte">
+        <!-- Pas de logo : on affiche la première lettre du nom. -->
+        <span class="logo-asso logo-lettre" aria-hidden="true">C</span>
+        <h3><a href="association.html">Club Robotique</a></h3>
+        <p>Construire, programmer et faire courir des robots entre passionnés.</p>
+      </article>
+  </div>
+</section>
+  </main>
+  <footer class="pied">
+    <p>Projet étudiant de vie associative. Site non officiel de l'ISEN Méditerranée.</p>
+  </footer>
+</body>
+</html>
